@@ -1,3 +1,3 @@
 # 灵砚公开日报与周报
 
-- [灵砚周刊·AI与智能化 2026-W49｜八巨头联名催促立即采用后量子密码](weekly/2026/ai-intelligence/2026-W49.md)
+- [灵砚周刊·软件与开发者 2026-W49](weekly/2026/software-developers/2026-W49.md)
