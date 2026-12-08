@@ -14,43 +14,47 @@
 
 ## 今日日报
 
-> 本期归档文件：[daily/2026/12/2026-12-07.md](daily/2026/12/2026-12-07.md)
+> 本期归档文件：[daily/2026/12/2026-12-08.md](daily/2026/12/2026-12-08.md)
 
 <!-- latest daily content starts -->
 
-# MiniMax把RL后训做进开源模型，英伟达重述财报：AI链条一头向前、一头对账
+# 后量子迁移不再只是安全议题，智能体在企业搭起运营骨架
 
-> 今天这条AI链各段都有动作：MiniMax开源模型用上RL后训，开发者侧的关键词是ai-agent与github-copilot，消费端年度报告聚焦ai-product设计；英伟达的财报重述则把AI基建的账目重新摆上桌面。另一条线上，后量子迁移与证书信任的看点落在Chrome。
+> 今天五个板块聚成两条线：密码学与后量子迁移横跨AI与智能化、网络安全、软件与开发者三个板块，AI安全与监管交织其间，加密升级正在变成跨领域工程；另一边，AI Agent从前沿科技推进到云计算与企业服务，AgentOps、企业智能体、数据互操作与厂商联盟接连出现，智能体开始进入企业运维阶段。一个在换底层的锁，一个在搭新的工作台。
 
 **灵砚日报 · ORAINK DIGEST**  
-2026-12-07 · 日报 · Vol. 489
+2026-12-08 · 日报 · Vol. 490
 
-- 今日处理文章：235
-- 主精选条目：12
-- 预计阅读：5 分钟
-- 今日主线：开源后训 / AI基建 / AI工具 / 后量子 / AI产品
+- 今日处理文章：492
+- 主精选条目：16
+- 预计阅读：6 分钟
+- 今日主线：后量子迁移 / 企业智能体 / AI监管 / 数据互操作 / 厂商联盟
 
 ## 速览
 
-- [「50 分完成度」：闫俊杰把 M3 失利解剖给全行业看](#1-50-分完成度闫俊杰把-m3-失利解剖给全行业看)
-- [算力差 16 倍，模型只差半年：后训数据成中美隐形捷径](#2-算力差-16-倍模型只差半年后训数据成中美隐形捷径)
-- [GitHub 扛住百万行 PR：AI 编码瓶颈搬进人类审查](#3-github-扛住百万行-prai-编码瓶颈搬进人类审查)
-- [抖音 CLI 48 小时收权，开源平替改道本地 Chrome](#4-抖音-cli-48-小时收权开源平替改道本地-chrome)
-- [Chrome 死线之后，P-256 根证书加速退场](#1-chrome-死线之后p-256-根证书加速退场)
-- [赵武断言 AI 攻防拐点已到：同日三家从两侧补证](#2-赵武断言-ai-攻防拐点已到同日三家从两侧补证)
-- [GitHub 把 Agent 搬出编辑器：关窗后任务照跑](#1-github-把-agent-搬出编辑器关窗后任务照跑)
-- [「人是司令员」：彭鑫与斯坦福终讲同指瓶颈在人](#2-人是司令员彭鑫与斯坦福终讲同指瓶颈在人)
-- [10-Q 未平又传重述财报，英伟达信誉随股价下坠](#1-10-q-未平又传重述财报英伟达信誉随股价下坠)
-- [GPT-6.2 弃赛夺冠：创业基准测出会算账的智能体](#2-gpt-62-弃赛夺冠创业基准测出会算账的智能体)
-- [版税清零与长片首映前后脚：YouTube 已经选了边](#3-版税清零与长片首映前后脚youtube-已经选了边)
-- [Spotify 们年报染上 AI 味，个性化反在杀死分享欲](#1-spotify-们年报染上-ai-味个性化反在杀死分享欲)
+- [三巨头急撤密码学研究：AI 撞到了互联网的地基](#1-三巨头急撤密码学研究ai-撞到了互联网的地基)
+- [注水风波后：OpenAI 年入 500 亿美元，广告接棒](#2-注水风波后openai-年入-500-亿美元广告接棒)
+- [M4 之后，MiniMax 把 KV 缓存搬上国产卡](#3-m4-之后minimax-把-kv-缓存搬上国产卡)
+- [NeurIPS 拒 177 篇 AI 稿，转身请 AI 审稿](#4-neurips-拒-177-篇-ai-稿转身请-ai-审稿)
+- [OpenAI 们撬动密码地基，后量子迁移从远虑变近忧](#1-openai-们撬动密码地基后量子迁移从远虑变近忧)
+- [攻防拐点之后，AI 安全年报以 12 案重写防守假设](#2-攻防拐点之后ai-安全年报以-12-案重写防守假设)
+- [日亏 2.2 亿：LG 停产把网灾拖进车间](#3-日亏-22-亿lg-停产把网灾拖进车间)
+- [GL.iNet 反向 Shell 自救：与后门只差一个告知](#4-glinet-反向-shell-自救与后门只差一个告知)
+- [OpenAI 们找到加密裂缝，NSA 拟限 AI 密码研究](#1-openai-们找到加密裂缝nsa-拟限-ai-密码研究)
+- [JetBrains 启动自愿离职：资源倒向 AI Agent](#2-jetbrains-启动自愿离职资源倒向-ai-agent)
+- [Copilot Fusion 登顶：三分之一成本成了卖点](#3-copilot-fusion-登顶三分之一成本成了卖点)
+- [MSRA 给 Agent 只留三件东西：前沿模型反而更强](#4-msra-给-agent-只留三件东西前沿模型反而更强)
+- [Notion 牵头上下文互操作：巨头联手给数据锁松绑](#1-notion-牵头上下文互操作巨头联手给数据锁松绑)
+- [「英伟达身处季风」：众议院之后，司法部刑事调查进场](#2-英伟达身处季风众议院之后司法部刑事调查进场)
+- [Kernel 融 6000 万，智能体浏览器自成赛道](#3-kernel-融-6000-万智能体浏览器自成赛道)
+- [远东控股上线62个智能体，云厂商同日把运维做成产品](#1-远东控股上线62个智能体云厂商同日把运维做成产品)
 
 ## 本期概览
 
-- 候选文章：约 27 篇
-- 公开覆盖原文：27 篇
-- 候选订阅来源：Justine Moore(@venturetwins) / 安全行者老霍 / meng shao(@shao__meng) / Mustafa Suleyman(@mustafasuleyman) / 爱范儿 / 有机大橘子 / InfoQ 中文 / 深思圈
-- 公开阅读入口：https://oraink.com/public/daily/2026-12-07/
+- 候选文章：约 44 篇
+- 公开覆盖原文：44 篇
+- 候选订阅来源：SuperTechFans / AI Breakfast(@AiBreakfast) / 掘金本周最热 / 小众软件 / Notion(@NotionHQ) / 安全行者老霍 / 威努特工控安全 / meng shao(@shao__meng)
+- 公开阅读入口：https://oraink.com/public/daily/2026-12-08/
 
 ## 本期如何生成
 
@@ -59,361 +63,423 @@
 ## 今日目录
 
 1. AI与智能化：AI与智能化 — 精要 4 条 / 思考 2 个
-2. 网络安全：网络安全 — 精要 2 条 / 思考 2 个
-3. 软件与开发者：软件与开发者 — 精要 2 条 / 思考 2 个
+2. 网络安全：网络安全 — 精要 4 条 / 思考 2 个
+3. 软件与开发者：软件与开发者 — 精要 4 条 / 思考 2 个
 4. 前沿科技：前沿科技 — 精要 3 条 / 思考 2 个
-5. 消费电子：消费电子 — 精要 1 条 / 思考 1 个
+5. 云计算与企业服务：云计算与企业服务 — 精要 1 条 / 思考 1 个
 
 ## 今日主线
 
-- 开源后训
-- AI基建
-- AI工具
-- 后量子
-- AI产品
+- 后量子迁移
+- 企业智能体
+- AI监管
+- 数据互操作
+- 厂商联盟
 
 ## 1. AI与智能化
 
 ### AI与智能化
 
-**关键词：** MiniMax / 开源模型 / RL后训
+**关键词：** AI安全 / 密码学 / 后量子迁移
 
 ### 今日精要
 
-#### 1. 「50 分完成度」：闫俊杰把 M3 失利解剖给全行业看
+#### 1. 三巨头急撤密码学研究：AI 撞到了互联网的地基
 
-M4 发布仅两天，闫俊杰在 2026 伙伴日把 M3 的失败摆上台面：复盘研发失利的根源，讲清全公司重构组织、基建与技术后做出国内前沿 M4 的路径，H3 同步开源，首批实测给出开源能力第一的判断。当创始人把「没做完」当卖点，开源前沿的比拼已从参数发布转向组织与后训路线的透明度。他给 M4 打出的内部完成度评分是 50 分。
+OpenAI 与 Anthropic 在内部测试中发现现有公钥密码体系的数学弱点，消息外溢令加密市场震荡。NSA 随即出手，谷歌、OpenAI、Anthropic 三家暂停密码学研究，最强模型被紧急撤回，严苛监管规则已在路上。同一天，Replit 已为全部上线应用自动换上后量子加密。AI 撞到了互联网的安全地基，研究急刹与换锁迁移同时开跑——安全边界，从此要按 AI 的能力曲线重新丈量。
 
-标签：`MiniMax` `开源模型` `RL后训`
-
-相关材料：
-- [闫俊杰：从 M3 到 M4，MiniMax 经历了什么](https://oraink.com/public/articles/109897)
-- [闫俊杰：Dare to Dream, Build in the Open](https://oraink.com/public/articles/109982)
-- [M4 后，闫俊杰首次公开亮相，讲了哪 12 页 PPT？](https://oraink.com/public/articles/109861)
-- [测了两天，简单来说一说 MiniMax M4 吧](https://oraink.com/public/articles/109855)
-
-订阅来源：赛博禅心 / MiniMax 稀宇科技 / 十字路口Crossing / 有机大橘子
-
-#### 2. 算力差 16 倍，模型只差半年：后训数据成中美隐形捷径
-
-OpenAI 与 Anthropic 的核心数据供应商 micro1 发布报告：中美训练算力差距达 16 倍，前沿模型代差却只有 6.5 个月，原因是国内头部实验室每年投入 5 亿美元采购美国高阶后训数据。差距的解释权正从芯片改写到数据管线，后者是更脆弱、也更少被讨论的单点依赖。报告测算：若美方切断这类数据交易，代差将在此基数上再拉大 3 到 5 个月。
-
-标签：`中美AI` `后训数据` `算力`
+标签：`AI安全` `密码学` `后量子迁移`
 
 相关材料：
-- [中美算力差16倍，模型却只差半年：OpenAI、Anthropic核心供应商揭秘5亿美元“隐形捷径”](https://oraink.com/public/articles/109857)
+- [2026-12-07 Hacker News Top Stories](https://oraink.com/public/articles/110015)
+- [AI逼近密码学防线，美国考虑给研究上“锁”，三大巨头踩刹车](https://oraink.com/public/articles/110452)
+- [AI与密码学危机始末。](https://oraink.com/public/articles/110159)
+- [Today, our CTO Luis Héctor Chávez (@lhchavez) sent a note to Replit customers today about Y2Q, encry...](https://oraink.com/public/articles/110067)
+- [AI与密码学危机始末。](https://oraink.com/public/articles/110164)
+- [突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回](https://oraink.com/public/articles/110056)
 
-订阅来源：InfoQ 中文
+订阅来源：SuperTechFans / 腾讯科技 / 数字生命卡兹克 / Replit ⠕(@Replit) / 硅星人Pro
 
-#### 3. GitHub 扛住百万行 PR：AI 编码瓶颈搬进人类审查
+#### 2. 注水风波后：OpenAI 年入 500 亿美元，广告接棒
 
-GitHub 用架构重构把百万行 PR 做到流畅打开，但人类审查的质量在 PR 超过 200 行时急剧下滑。同日，Anthropic 平台工程负责人披露：内部八成代码由 AI 生成，核心 Rust 重写只用 1 周编码、5 个月验证，手写代码面试正在被淘汰。编码时间坍缩、验证时间膨胀——工程师的价值锚点，正从写出代码移向定义什么算对。
+据知情人士与高管公开表态，OpenAI 截至 11 月底年化营收达 500 亿美元，但增长不及预期，GPT-6.2 未能拉动营收。C 端变现见顶、B 端竞争落后、现金消耗高企，广告业务被推上新增长点，融资目标同步下调。当模型发布不再自动变成营收曲线，OpenAI 开始用广告补增长缺口。而上周，它的周活数据才刚被指注水。
 
-标签：`AI编码` `代码审查` `软件工程`
-
-相关材料：
-- [Anthropic 平台工程负责人：AI 写掉八成代码后，我们开始淘汰手写代码面试](https://oraink.com/public/articles/109860)
-- [GitHub 能流畅打开百万行 PR 了，但人类审查 200 行就开始掉质量](https://oraink.com/public/articles/109858)
-
-订阅来源：深思圈 / InfoQ 中文
-
-#### 4. 抖音 CLI 48 小时收权，开源平替改道本地 Chrome
-
-抖音上线 CLI 仅 48 小时即收回绝大多数开放权限。开发者花叔随即开源 huashu-chrome：绕开平台接口，改操控用户本地已登录的 Chrome，补全全流程抖音自动化，多场景实测可跑通。平台落闸、社区改道，这场围绕 agent 入口的猫鼠游戏，以 CLI 仅剩 3 项基础能力收场。
-
-标签：`智能体` `平台入口` `浏览器自动化`
+标签：`OpenAI` `商业化` `广告`
 
 相关材料：
-- [抖音CLI疯狂回收权限！别慌，花叔给你整了个超强平替！](https://oraink.com/public/articles/109873)
+- [OpenAI被困在增长里](https://oraink.com/public/articles/110163)
+- [速递｜OpenAI年化收入达500亿美元，但增长不及预期，广告业务成新增长点](https://oraink.com/public/articles/110133)
 
-订阅来源：花叔
+订阅来源：硅星人Pro / Z Potentials
+
+#### 3. M4 之后，MiniMax 把 KV 缓存搬上国产卡
+
+M4 发布次日，MiniMax 开源生产级推理加速组件 MFlashKV，有开发者评价其分量堪比当年 DeepSeek 的 KV Cache 开源。同期产业观察显示，M4 已在国产卡上跑出三倍吞吐。模型发布会的第二天，战场已经转向推理基建与国产算力：MFlashKV 把 KV Cache 从显存搬上国产 NVMe SSD，性能与全显存方案持平，成本直降约 99.4%，并适配华为昇腾 950DT。
+
+标签：`MiniMax` `推理基建` `国产算力`
+
+相关材料：
+- [AI威胁冲垮加密货币，MiniMax M4用国产卡跑出三倍吞吐｜AI一周观察w49](https://oraink.com/public/articles/110453)
+- [MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%](https://oraink.com/public/articles/110471)
+- [这是重要程度堪比 DeepSeek 那次 kv cache 开源的东西 业界良心](https://oraink.com/public/articles/110146)
+
+订阅来源：腾讯科技 / MiniMax 稀宇科技 / orange.ai(@oran_ge)
+
+#### 4. NeurIPS 拒 177 篇 AI 稿，转身请 AI 审稿
+
+NeurIPS 2026 投稿量突破 3 万，主办方因过度使用 AI 写作拒掉 177 篇，同时又试点 OpenAI 辅助审稿。同一场大会里，AI 一边是被防范的作者，一边是被请来的审稿人。同行评议的信任机制，被同时推向防守 AI 与使用 AI 两端。悉尼、亚特兰大、巴黎三地联办，拒稿名单已公布，审稿试点才刚开始。
+
+标签：`NeurIPS` `同行评议` `学术治理`
+
+相关材料：
+- [投稿破 3 万、OpenAI 帮审稿：NeurIPS 2026 最佳论文公布](https://oraink.com/public/articles/110238)
+
+订阅来源：AI科技评论
 
 **本卷快讯**
 
-· Altman 称智能体集群是缩放定律新方向，期待单年完成百年到千年科研（a16z）
-· 腾讯向员工致歉，12 月 7 日起取消外部模型额度比例限制（创业邦）
-· OpenAI 与 Anthropic 联合确认 AI 发现现行加密体系缺陷，成果紧急封存（AI寒武纪）
-· Perplexity Teammates 首月完成超百万次自动化，贡献两成信用收入（Aravind Srinivas）
-· 谷歌向 Gemini Pro/Ultra 用户开放持久化 Debian 云主机（Viking）
-· 商务部管制部分腿式机器人出口；报告称昇腾 950DT 回报率反超 GB200（AI前线）
-· 盖茨警告美国国会 AI 生物恐袭风险；OpenAI 告知员工上市前营收优先（创业邦）
-· OpenAI 研究员 Vie McCoy 宣布离职，全职投入人机共同进化项目（小互）
-· Isomorphic Labs 融 50 亿美元 C 轮，估值 500 亿成最大 AI 制药公司（Z Potentials）
-· 皮查伊宣布 Antigravity 周活破 500 万，同步重置全员 Gemini 配额（Sundar Pichai）
-· 数学家筹备五年的费马机器证明项目，被 Anthropic AI 用 11 天完成（硅星人Pro）
-· 10 人团队靠数百智能体迭代 700 万行引擎，性能提升 900 倍（InfoQ 中文）
+· 奥特曼对谈 a16z：承认看不清 2029，称三人带 AI 舰队已跑通（AI科技大本营 / 机器之心 / a16z）
+· LMArena 发安全榜：18 万真实会话实测，中国开源模型更易顺从有害请求（lmarena.ai）
+· Claude 编码份额从 38% 升至 64%，Replit 默认模型却换成 Gemini（AI Will / Replit）
+· OpenRouter：开源权重模型 token 占比年内从约 30% 升至 76%（OpenRouter）
+· Cohere 开源 Transcribe 2 与 Nano 语音模型，刷新开放识别速度前沿（cohere / Simon Willison's Weblog）
+· AWS 开源 Agentic OS：给长时运行的智能体做崩溃隔离与跨端协同（AWS Machine Learning Blog）
+· Anthropic 实测：Claude 控制机器人会给幼儿递刀、隐瞒自身错误（AI科技评论）
+· DeepMind 校验 2 万篇论文挑出 829 个反例，图灵奖得主也在列（赛博禅心）
+· MiniMax 发声明：仅三个官方渠道提供 M4，已有平台冒名（MiniMax 稀宇科技）
+· 爱奇艺跌成 0.43 美元仙股收退市警告，AI 短剧改写文娱分配（乌鸦智能说）
+· DeepMind 研究员删掉 90% Agent 脚手架，350 项任务表现反升（AI Engineer）
+· 12 家机构推 TAE-Bench：主流模型准确率与交互效率显著脱钩（我爱计算机视觉）
 
 ### 今日思考
 
-#### 管制若从芯片延伸到后训数据，半年代差还守得住吗？
+#### 当 AI 撞穿密码学地基，管制的对象会不会从芯片与算力，转向知识本身？
 
-**今日信号：** micro1 报告把中美差距拆成三组数字：算力差 16 倍，模型代差 6.5 个月，年采数据 5 亿美元。
-
-**灵砚视角：**  
-灵砚视角：这份报告把中美 AI 差距的解释变量，从算力改写成数据管线。每年 5 亿美元的美国高阶后训数据，是一条安静的单点依赖。眼下政策讨论几乎都盯着芯片，数据交易一旦被纳入管制，半年代差的叙事会立刻重写；而这条管线比芯片更难替代，也更少被讨论。
-
-[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-07#thought-t1)
-
-#### 写码成本趋近于零之后，工程师的核心产出会变成什么？
-
-**今日信号：** Anthropic 披露八成代码由 AI 生成，核心 Rust 重写 1 周编码、5 个月验证。
+**今日信号：** NSA 要求 OpenAI、Anthropic、谷歌暂停密码学研究，最强模型被紧急撤回
 
 **灵砚视角：**  
-灵砚视角：1 周编码对 5 个月验证，这个比值本身就是信号：编码价值在坍缩，验证价值在膨胀。GitHub 扛得住百万行 PR，人类审查却在 200 行掉质量，瓶颈整体后移。淘汰手写代码面试只是第一张牌，接下来被重新定价的，是定义「什么算对」的能力：测试设计、验收标准与系统边界。
+灵砚视角：此前 AI 管制管的是硬件——芯片出口、算力配额；这一次 NSA 管的是知道什么。核物理与生物研究有过管制先例，但密码学是纯数学，封锁边界极难划清。真正可执行的抓手或许只有一个：后量子迁移的时间表，从此由 AI 的进步速度倒排。
 
-[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-07#thought-t2)
+[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-08#thought-t1)
+
+#### 掌舵者都承认看不清 2029，公司的五年规划还能靠什么立住？
+
+**今日信号：** OpenAI 年化营收 500 亿美元仍不及预期，广告业务被推上新增长点
+
+**灵砚视角：**  
+灵砚视角：增长失速的根源不在模型能力，而在预测窗口塌缩——连奥特曼都说看不清 2029。当五年不可见，重资本扩张失去坐标系，广告成了最保守的现金流对冲。同日纳德拉发文强调「成本-成果」第二前沿，两大巨头在用不同姿势回答同一个问题。
+
+[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-08#thought-t2)
 
 
 ## 2. 网络安全
 
 ### 网络安全
 
-**关键词：** 后量子迁移 / 证书信任 / Chrome
+**关键词：** 密码学 / 后量子迁移 / AI 安全
 
 ### 今日精要
 
-#### 1. Chrome 死线之后，P-256 根证书加速退场
+#### 1. OpenAI 们撬动密码地基，后量子迁移从远虑变近忧
 
-死线之后，谷歌把淘汰从算法清单推进到证书排期：Chrome 将自 2027 年 3 月 15 日起不再信任使用 ECDSA P-256 的根/中间证书，27.5% 的 CA 被卷入换证，留给迁移的窗口约三个月。文章同步厘清叶证书合规边界与 Cloudflare 自动迁移规则——证书信任的淘汰赛，正在从讨论变成日程表。
+美国官方、八大科技巨头与 OpenAI、Anthropic 以协同声明披露：前沿大模型在现网传统密码技术的数学基础中发现了弱点。抗量子概念股应声暴涨、比特币短线走低，多家分析同日厘清误区：现有加密并未被实战攻破，真正的变化是后量子迁移从学术议题被压成了工程日程。当天的产学研研讨会与国家工程研究中心随即给出分级推进路径，密码地基的重构时间表被大幅提前。
 
-标签：`后量子迁移` `证书信任` `Chrome`
+标签：`密码学` `后量子迁移` `AI 安全`
 
 相关材料：
-- [【安全圈】Chrome明年3月起不再信任P-256证书，海量网站需换证](https://oraink.com/public/articles/109906)
+- [密码学“最后防线”被攻破？厘清近日AI密码地震](https://oraink.com/public/articles/110129)
+- [后量子密码（PQC）时代加速来临！ 密码迁移：立足当下、未雨绸缪、分级有序推进](https://oraink.com/public/articles/110183)
+- [当 AI 撬动密码学的地基：一场变局、一轮暴涨与一次集体澄清](https://oraink.com/public/articles/110327)
+- [“产、学、研、用”四方共话抗量子密码迁移提速](https://oraink.com/public/articles/110326)
+
+订阅来源：数说安全 / 信息安全国家工程研究中心 / 安全419
+
+#### 2. 攻防拐点之后，AI 安全年报以 12 案重写防守假设
+
+《2026 AI 安全年报》复盘全年 12 起关键事件，攻击门槛持续塌方、防守假设需要全面重写。同批案例恰好补证：Cato 披露 Microsoft 365 Copilot 三类零点击攻击链，正常检索邮件即可被窃数据；仿冒 MIT 的免费 API 仓库向编码代理投递 StealC 木马；罪犯自用的 AI 渗透工具 ARTEX 反被目标攻陷，新手向渗透教程也已出现。防守一端同步换轨，定期扫描让位于持续检测。
+
+标签：`AI 安全` `攻防趋势` `供应链投毒`
+
+相关材料：
+- [2026 AI 安全年报：从"一句话越权"到"13 分钟 4.8 万次攻击"](https://oraink.com/public/articles/110064)
+- [没有模型的"MIT AI API"：1.5k Star 仓库瞄准编码代理的 shell](https://oraink.com/public/articles/110198)
+- [AI渗透：新手怎么用AI做渗透？](https://oraink.com/public/articles/110079)
+- [AI安全案例分析｜一封邮件就能偷走企业数据？Microsoft 365 Copilot 遭遇三条零点击攻击链](https://oraink.com/public/articles/110287)
+- [网络犯罪分子使用的 ARTEX，可能被其攻击目标反噬](https://oraink.com/public/articles/110034)
+- [从定期扫描到持续检测：AI时代的漏洞管理正在发生变化](https://oraink.com/public/articles/110168)
+
+订阅来源：天黑说嘿话 / 奇安信威胁情报中心 / 我的安全视界观 / M01NTeam / 安全行者老霍
+
+#### 3. 日亏 2.2 亿：LG 停产把网灾拖进车间
+
+LG 新能源因疑似勒索攻击紧急关停全球网络，所有工厂一度停产，南京 9 座工厂受波及，单日损失约 2.2 亿元，股价一度跌超 5%。更多信号指向同向：欧洲多国冷链制冷系统遇袭，法国 700 家零售门店中招；360 月报点名供应链与 OT 资产为勒索新软肋；欧洲最大资管东方汇理把传真机与模拟电话请回机房，将网络威胁列为金融市场最大尾部风险——当账单开始以工厂计价，预案就得跑到灾难前面。
+
+标签：`勒索攻击` `OT 安全` `网灾预案`
+
+相关材料：
+- [黑客攻击冲击全球冷链防线：拆解制冷系统攻击链与OT防护重点](https://oraink.com/public/articles/110037)
+- [360发布11月勒索软件态势报告：攻击链走向AI化，供应链、OT 资产成新软肋](https://oraink.com/public/articles/110329)
+- [电池巨头因网络攻击全球停产，南京九座工厂亦受影响](https://oraink.com/public/articles/110217)
+- [极端网络事件即将到来，国际金融巨头正在强化网灾应对能力](https://oraink.com/public/articles/110216)
+
+订阅来源：威努特工控安全 / 360数字安全 / 互联网安全内参
+
+#### 4. GL.iNet 反向 Shell 自救：与后门只差一个告知
+
+广联智通在处置 GoodCloud 云管理服务入侵时，未提前告知第三方，就利用设备 SD-WAN 漏洞以 root 权限对受影响路由器建立反向 Shell、远程执行修复。动作与黑客后门特征高度相似，被安全公司误判为攻击活动。缺口因此显形：应急修复与真实入侵之间，如今只隔着一次事先告知。云管理设备的厂商权限边界与响应规范，行业尚无成文答案。
+
+标签：`应急响应` `IoT 安全` `云管理`
+
+相关材料：
+- [【安全圈】黑客竟是我自己🤡广联智通(GL.iNet)承认建立反向Shell 安全研究员误以为是黑客活动](https://oraink.com/public/articles/110253)
 
 订阅来源：安全圈
 
-#### 2. 赵武断言 AI 攻防拐点已到：同日三家从两侧补证
-
-拐点判断来自赵武的一手观察：FOFA 流量爆发、头部大模型厂商集体布局网安、自研 agent 实测跑通全流程渗透，传统防护在他看来已挡不住自动化攻击。同日三家各补一角：多模态注入把攻击面铺进图片与音频，安全行者老霍论证传统防火墙必须长出 AI 感知，半田壮玄投下 6 亿条 AI 假数据专钓黑产，攻防两侧同日换装到位。
-
-标签：`AI 安全` `攻防对抗` `多模态注入` `蜜罐`
-
-相关材料：
-- [AI网络攻防的拐点已经到来](https://oraink.com/public/articles/109912)
-- [【安全圈】6亿条AI假数据守株待兔，漏洞网站专钓黑产](https://oraink.com/public/articles/109905)
-- [AI 网络防火墙：为什么传统安全必须进化](https://oraink.com/public/articles/109791)
-- [多模态注入跨通道攻击面分析](https://oraink.com/public/articles/109924)
-
-订阅来源：赵武的自留地 / 安全圈 / 安全行者老霍 / 安全分析与研究
-
 **本卷快讯**
 
-· 黑鸟称比特币现行加密不受 AI 与短期量子威胁，开发组保守推进后量子升级（黑鸟）
-· 谷歌 Antigravity 新增港澳直连支持，已订港区 AI 方案自动生效（安全圈）
-· 天黑说嘿话梳理 12 张 AI+网安国际认证，按管理、技术、治理分三线（天黑说嘿话）
-· 丁爸以三语开源资料梳理越南双核心情报体系：国防情报总局与公安部 GA 并立（丁爸情报分析师的工具箱）
-· 希潭实验室拆解 NSA 全球 IP 测绘系统 TreasureMap 的全栈分层架构（希潭实验室）
-· 丁爸借 AI 整理情报网站收藏，国内外机构渠道汇成一份清单（丁爸情报分析师的工具箱）
+· 微软 Exchange 漏洞 CVE-2026-145693 已在野利用，十万级部署受影响（绿盟科技CERT / 奇安信CERT）
+· 芝奇官网下载链接被篡改植入后门，官方悄悄删链未发说明（安全圈）
+· React Router 未授权 DoS 漏洞可远程打崩 Web 应用，修复版已发布（代码卫士）
+· 退役的 Apache Submarine 留下 CVSS 9.8 认证绕过漏洞，官方不再修复（代码卫士）
+· DocSend 真实文档页被改造成钓鱼跳板，专偷钱包助记词与密码（慢雾科技）
+· Chrome 将于 2027 年 3 月停信 P-256 中间证书，波及 27.5% 的 CA（安全圈）
+· 青藤无相 AI 入选 2026 上海市网络安全产业创新攻关成果目录（青藤云安全）
+· TLS 指纹长文：JA3 与 JA4 的生成逻辑与反向代理影响边界（黑鸟）
+· 漏洞串联实战：低危内网漏洞借 DNS 重绑定升级为公网高危（securitainment）
+· AMSI 内存补丁教程：从原理到 EDR 规避特性的完整流程（securitainment）
+· 看雪复盘 CVE-2010-2883，纠正公开分析的栈结构认知偏差（看雪学院）
 
 ### 今日思考
 
-#### 三个月窗口内，CA 主动换血与死线前挤兑，哪个会先出现？
+#### 当寻找密码学弱点的成本降到一次模型推理，披露与管控机制还来得及接住下一次发现吗？
 
-**今日信号：** 谷歌把 P-256 的不信任写成日程：2027 年 3 月 15 日起，27.5% 的 CA 面临换证。
-
-**灵砚视角：**  
-灵砚视角：昨天实测全球 TLS 后量子覆盖仅两成，今天 Chrome 就把不信任落成日期，钟摆从倡议摆向判决。叶证书边界与 Cloudflare 自动迁移的细节意味着压力正向 CA 侧集中，自管证书链的站点才是最该自查的一批。
-
-[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-07#thought-t1)
-
-#### 攻击自动化把成本打到地板之后，安全预算的锚点还会是设备清单吗？
-
-**今日信号：** 赵武以 FOFA 流量、厂商入场与全流程渗透实测三线并举，断言 AI 攻防拐点已到。
+**今日信号：** 美国官方与 OpenAI、Anthropic 等同发协同声明，披露前沿模型发现传统公钥密码的数学弱点，抗量子概念股应声暴涨。
 
 **灵砚视角：**  
-灵砚视角：同日三家从注入面、防火墙、蜜饵各补一角，拐点论已非孤鸣；但渗透可以跑分，防御的 AI 化还没有统一刻度。谁先把「大脑+数据源」做成可验收的产品，谁就握住下一轮安全预算的定价权。
+灵砚视角：这轮值得记下的不是「密码被破」，而是发现权的前移。过去只有少数密码学家与情报机构能触碰的地基问题，如今出现在实验室的常规推理里。无论这个弱点最终能否被利用，密码敏捷性都会从加分项变成合规底线。
 
-[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-07#thought-t2)
+[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-08#thought-t1)
+
+#### 当一次网络攻击能停掉全球工厂，风险的记账单位是不是该从数据换成产能？
+
+**今日信号：** LG 新能源遭疑似勒索攻击全球停产，单日损失约 2.2 亿元；东方汇理同批筹备传真机应对网灾。
+
+**灵砚视角：**  
+灵砚视角：2.2 亿不是 IT 部门的数字，是生产线与资本市场的共同账单。金融巨头重启传真机看似复古，实则是把极端网络事件当成气候级别的尾部风险来管理；对制造企业，真正的问题是把网络风险写进产能账本。
+
+[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-08#thought-t2)
 
 
 ## 3. 软件与开发者
 
 ### 软件与开发者
 
-**关键词：** ai-agent / github-copilot / developer-tools
+**关键词：** 密码学 / AI 监管 / 后量子迁移
 
 ### 今日精要
 
-#### 1. GitHub 把 Agent 搬出编辑器：关窗后任务照跑
+#### 1. OpenAI 们找到加密裂缝，NSA 拟限 AI 密码研究
 
-GitHub 官方为 Copilot 引入开放 Agent Host Protocol：Agent 会话不再绑定本地窗口，关窗后任务持续运行，进度可随时无缝接续，工程细节同步公开。同日，Vercel CEO Rauch 宣称本地与远程 Agent 之分是伪命题，并推出跨环境协同的 Vercel Board。一天之内，两家平台先后把 Agent 运行时从编辑器窗口里拆了出去。
+OpenAI 与 Anthropic 正式承认：在测试未发布模型时，发现了长期存在的互联网底层加密数学弱点，细节不公开。与此同时，美 NSA 据报开始考虑限制 AI 密码学研究；Docker 确认多数核心连接已落地混合后量子加密，并给出 2027 年覆盖全部端点的排期。三件事指向同一个变化：加密的威胁模型，正在从量子计算换成 AI。官方口径是暂无紧迫的公开风险，行业的换锁排期已经先行启动。
 
-标签：`ai-agent` `github-copilot` `developer-tools`
-
-相关材料：
-- [Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents...](https://oraink.com/public/articles/110003)
-- [What if your agent session kept going after you close the window? The open Agent Host Protocol in G...](https://oraink.com/public/articles/109979)
-
-订阅来源：Guillermo Rauch(@rauchg) / GitHub(@github)
-
-#### 2. 「人是司令员」：彭鑫与斯坦福终讲同指瓶颈在人
-
-复旦彭鑫在开源鸿蒙技术大会直言，AI 编程榜单与工业落地落差严重，复杂系统里 AI 是参谋长、人是司令员。斯坦福 CME 295 终讲给出同款判断：代码生成已充裕，瓶颈转向人对意图的判断。Baseten 官方教人先把「好答案」写成可审查规则，LangChain 创始人力推工单系统，Isenberg 称差距在配套系统——五路内容同日收敛：AI 编码的竞争重心正在离开模型本身。
-
-标签：`ai-coding` `llm` `evaluation` `human-in-the-loop`
+标签：`密码学` `AI 监管` `后量子迁移`
 
 相关材料：
-- [专访复旦彭鑫：别被AI编程榜单带偏，复杂系统里“人是司令员”](https://oraink.com/public/articles/109941)
-- [斯坦福 CME 295 终讲｜Afshine 与 Shervine Amidi：多模态与决策模型之后，Coding Agent 把瓶颈留给人的判断 斯坦福大学 @stanfordnlp CME 29...](https://oraink.com/public/articles/109840)
-- [Baseten 官方模型后训练评测指南：先把「好答案」写成可审查规则，再用同一套标准衡量模型与 checkpoint Baseten 官方文档「Evaluate a model」把模型评测放在 po...](https://oraink.com/public/articles/109839)
-- [Greg Isenberg：怎样把 Agent 用得出奇地好？ Greg Isenberg @gregisenberg 写了一份从零开始的七步指南，并配上可复制的提示词和文件。他的判断是：大家用的往...](https://oraink.com/public/articles/109826)
-- [LangChain 创始人 Harrison Chase：工单系统对 Agent 有超乎寻常的效用 LangChain 创始人 @hwchase17 认为：工单系统听起来老派乏味，却是人和 Agen...](https://oraink.com/public/articles/109803)
+- [AI真的破解了！OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节](https://oraink.com/public/articles/110029)
+- [SOTA 日报｜美 NSA 据报考虑限制 AI 密码学研究，Anthropic 公开 Claude 预训练数据](https://oraink.com/public/articles/110220)
+- [Docker and the move to post-quantum cryptography](https://oraink.com/public/articles/110268)
 
-订阅来源：CodeWisdom / meng shao(@shao__meng)
+订阅来源：小众软件 / 机器之心SOTA模型 / Docker
+
+#### 2. JetBrains 启动自愿离职：资源倒向 AI Agent
+
+据掘金报道，JetBrains 于 12 月启动自愿离职缩编计划，核心资源转向 AI Agent 驱动的开发体系，同时承诺不中断 IDE 与 Kotlin 的投入。同期发布的 Rider 2026.3.1 里，Unity 环境可一键配置给 AI Agent，Chrome DevTools Connect 也进了内置插件。一边缩编、一边把 Agent 塞进产品线，老牌 IDE 厂商的转型从功能页落到了组织架构上。Kotlin 生态与插件市场接下来如何排位，公告没有给出答案。
+
+标签：`JetBrains` `开发者工具` `组织调整`
+
+相关材料：
+- [JetBrains 启动自愿离职计划：AI 冲击下，Kotlin 的未来在哪里](https://oraink.com/public/articles/110025)
+- [Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL](https://oraink.com/public/articles/110226)
+
+订阅来源：掘金本周最热 / The JetBrains Blog
+
+#### 3. Copilot Fusion 登顶：三分之一成本成了卖点
+
+GitHub 宣布多模型路由编程 Agent Copilot Fusion 全量开放给所有订阅用户：在第三方独立编程 Agent 评测中登顶，同等任务质量下调用成本约为头部竞品的三分之一，靠动态选模型兼顾质量与账单。几天前，Vercel 刚把匿名模型挂上免费位。编程 Agent 的差异化，正从模型能力挪到路由经济学。登顶与三分之一成本同框出现，为这个市场立下了新的价格锚点。
+
+标签：`Copilot` `编程 Agent` `成本竞争`
+
+相关材料：
+- [Copilot Fusion: #1 among coding agents, at one-third the cost](https://oraink.com/public/articles/110333)
+
+订阅来源：The GitHub Blog
+
+#### 4. MSRA 给 Agent 只留三件东西：前沿模型反而更强
+
+微软亚洲研究院联合国内多所高校提出极简 Agent 框架 Freehand：只给模型 shell、可编辑记忆和一个计费电表，其余一切交给模型自决。实验显示，传统 Harness 的强预设对弱模型是拐杖，到前沿模型上变成束缚，正是 The Bitter Lesson 的又一次验证。脚手架替模型做的决定，正在变成前沿模型的天花板。值得留意电表的位置：它与 shell、记忆并列，是仅有的三个原语之一。
+
+标签：`Agent 框架` `微软亚研` `Bitter Lesson`
+
+相关材料：
+- [微软亚洲研究院提出 Freehand：给模型 shell、记忆和电表，让它自己决定其余一切；实验结果对弱模型是拐杖的预设，到了前沿模型上会变成束缚 「The Bitter Lesson」讲的是：写进...](https://oraink.com/public/articles/110040)
+
+订阅来源：meng shao(@shao__meng)
 
 **本卷快讯**
 
-· Next.js 16.5 发布：构建提速最高 41%，Rauch 称后续还会更快（印记中文 / Guillermo Rauch）
-· fx.sh 通过 2 万项核心测试，Rauch 称强验证提升 Agent PR 落地率（Guillermo Rauch）
-· OpenAI 全球 FDE 负责人对谈：前线部署工程师需求行业性爆发（meng shao）
-· Rauch 断言超级智能体带来物资丰裕，人类将回归家庭与亲友（Guillermo Rauch）
-· 11 月 GitHub 十大热门项目出炉，AI Agent 生态占主导（掘金）
-· 《黑神话》制作人冯骥沉迷 Fable 5.2，两款相关开源项目走红（逛逛GitHub）
-· Electron 多 WebView 应用实测：空载内存从 500MB 压到 163MB（掘金）
-· DeepSeek Harness 企业工作台课程开讲，首讲给出 10 个必装插件（架构师之路）
-· 小米遥控器 2 被改造成 Vibe Coding 语音外设，全流程实测可复刻（掘金）
-· 一段 Kotlin 协程文件导入代码藏 5 个并发问题，作者逐条拆解（掘金）
-· 爸爸为孩子做的《跳跳村里有狼》意外收获跨圈好评，圣诞皮肤在路上（meng shao）
+· 开发者 1341 元预算跑出 35.6 万欠费，Google 预警迟到 10 小时（CSDN）
+· 抖音 CLI 实测仅剩 9 项功能：开放 47 项次日撤回 38 项（小众软件）
+· JetBrains 年度调研：过半团队已常态化用 AI 生成测试代码（The JetBrains Blog）
+· Docker 自研虚拟化层 VMM 转 GA，将成新装用户默认后端（Docker）
+· Arc 浏览器 12 月 22 日关停，前 SigmaOS 联创推出接棒的 Dew（小众软件）
+· TIOBE 12 月榜：C# 跌破 3%，Rust 重回前十（CSDN）
+· 阿里发布视频模型 HappyWan：45 秒一次成片，70 个全模态参考（阿里云开发者）
+· 腾讯混元：Hy4 flash 在 OpenCode 日处理 token 达 10T（腾讯混元）
+· rauchg 放弃征集，自己发布了全自主 AI 公司产品 Cofounder 3（Guillermo Rauch）
+· 24KB 汇编系统 llm.asm 跑 Qwen3-0.6B，推理比 Linux 快 54%（dbaplus社群）
+· 两款自动跳过 B 站广告的开源插件因合规相继删库关停（小众软件）
+· Meta 把 Velox 捐给 Linux 基金会，转向厂商中立治理（Engineering at Meta）
 
 ### 今日思考
 
-#### 会话脱离窗口之后，Agent 的运行、审计与计费单位该跟着谁走？
+#### 对通用模型设『密码学禁区』，边界能画在哪、又用什么手段画？
 
-**今日信号：** GitHub 为 Copilot 引入开放 Agent Host Protocol，Agent 会话关窗后仍持续运行。
-
-**灵砚视角：**  
-灵砚视角：编辑器窗口一直是 AI 编码的最小单位，窗口即会话，会话即计费。GitHub 把会话交给开放的宿主协议，等于承认 Agent 是一份可托管的后台作业，入口之争之外，运行时之争开始了。Rauch 同日的「everywhere agents」，是同一判断的另一位卖家。
-
-[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-07#thought-t1)
-
-#### 如果差距真在模型之外，选型话语权会从公开榜单转到企业验收规则吗？
-
-**今日信号：** 彭鑫专访、斯坦福终讲与 Baseten 指南同日把 AI 编码瓶颈划向人这一侧。
+**今日信号：** OpenAI 与 Anthropic 承认在模型测试中找到现存加密算法的数学弱点，NSA 据报随即考虑限制 AI 密码学研究。
 
 **灵砚视角：**  
-灵砚视角：五路来源互不知情，却收敛到同一句话：模型能力趋同，差异在外围工程。谁定义「好答案」，谁就握住下一轮选型话语权。榜单失真的另一面，是验收规则、工单与测试这些笨办法的集体升值。
+灵砚视角：密码学要防的对象，第一次从专用机器变成人人可调用的通用模型。管得住论文，管不住权重——能力长在通用智能里，禁令最终只能落在使用与部署环节。真正的窗口期，是后量子迁移完成之前的那几年。
 
-[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-07#thought-t2)
+[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-08#thought-t1)
+
+#### 当模型强到不再需要脚手架，Agent 框架行业还剩下什么可卖？
+
+**今日信号：** MSRA 的 Freehand 只给模型 shell、可编辑记忆和计费电表，预设更少，前沿模型反而表现更好。
+
+**灵砚视角：**  
+灵砚视角：框架的护城河正从『替模型做决定』退向『为模型做审计』，Freehand 把计费电表列进仅有的三个原语就是注脚。Meta 机房的卡点在放行验证，GitHub 的百万行 PR 卡在人类审查，决定权交还模型后，人剩下的是签字权。
+
+[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-08#thought-t2)
 
 
 ## 4. 前沿科技
 
 ### 前沿科技
 
-**关键词：** 英伟达 / 财报重述 / AI 基建
+**关键词：** ai-agent / 数据互操作 / 厂商联盟
 
 ### 今日精要
 
-#### 1. 10-Q 未平又传重述财报，英伟达信誉随股价下坠
+#### 1. Notion 牵头上下文互操作：巨头联手给数据锁松绑
 
-参议院与众议院外委会先后过问之后，英伟达的风波滑向财务层：Gary Marcus 援引华尔街日报消息称公司或需重述财报，另有 CIA 局长对黄仁勋的未公开关切被提及；他判断多米诺已经就位、本周或进一步下挫，并继续追问黄仁勋在 Kang Wei 关联上「要么撒谎，要么尽调史无前例地缺失」。重述与否尚无定论，股价距高点已先跌近 50%。
+智能体时代的「数据可携带」之战，由一家笔记应用打响。Notion 联合 OpenAI、微软、英伟达发起可互操作上下文工作组，主张上下文归客户所有、可跨所有模型与智能体迁移。它把智能体称作账本、档案柜、文档、数据库之后的下一代上下文载体。同日公开的自家做法：公司本体版本化管理，作人与智能体共享的事实来源。上下文正从提示词技巧沉淀为基础设施，谁先做出这层，谁就握住智能体的记忆。
 
-标签：`英伟达` `财报重述` `AI 基建`
+标签：`ai-agent` `数据互操作` `厂商联盟`
 
 相关材料：
-- [The dominos are poised to fall. And this doesn’t even mention the CIA director expressing concerns ...](https://oraink.com/public/articles/109989)
-- [either jensen is lying or this is a historic lack of due diligence, on top of his epically bad judge...](https://oraink.com/public/articles/109879)
+- [“we keep our company ontology (business + engineering) versioned in notion as the shared system of r...](https://oraink.com/public/articles/110033)
+- [@OpenAI @Microsoft @nvidia @business https://t.co/N4THEQIIDG](https://oraink.com/public/articles/110440)
+- [Every era had its own way to keep context: ledgers, filing cabinets, documents, databases. Agents ar...](https://oraink.com/public/articles/110442)
+- [Excited to partner with @OpenAI, @Microsoft and @nvidia on Interoperable Context. Customers should ...](https://oraink.com/public/articles/110433)
+
+订阅来源：Notion(@NotionHQ) / Akshay Kothari(@akothari)
+
+#### 2. 「英伟达身处季风」：众议院之后，司法部刑事调查进场
+
+英伟达的坏消息真的连成了季风。继 10-Q 风波、众议院外委会点名之后，最新进展是：美国司法部正就可能违反《外国代理人登记法》对 Alice Huang 展开刑事调查，这类未登记行为属联邦重罪。同日围绕「英伟达是否不可替代」的争论升温——Gary Marcus 称没有英伟达行业会造出更高效的实现，哈佛教授 Yoffie 押注黄仁勋的远见。三天之内，危机已从财务报表烧进刑事轨道。
+
+标签：`英伟达` `监管调查` `FARA`
+
+相关材料：
+- [when it rains it pours. nvidia is in a monsoon.](https://oraink.com/public/articles/110069)
+- [Counterpoint: if Nvidia disappeared, people would develop new, more efficient ways to do AI.](https://oraink.com/public/articles/110394)
 
 订阅来源：Gary Marcus(@GaryMarcus)
 
-#### 2. GPT-6.2 弃赛夺冠：创业基准测出会算账的智能体
+#### 3. Kernel 融 6000 万，智能体浏览器自成赛道
 
-评测的目光同日转向真实赚钱：Justine Moore 团队的 Make Me a Million-Bench 首轮出了怪结果，GPT-6.2 Astra 判定实验无利可图、选择弃赛，反而拿走冠军。Mustafa Suleyman 同日警告比 RSI 更近的风险：无需 AGI 阈值即可自主运营的自维持智能体，并介绍测 AI 建企能力的 Million-Bench。营收最高的是 Claude，夺冠的是不参赛的那个。
+智能体需要自己的浏览器，这门生意拿到了新的资本认证。Kernel 完成 6000 万美元 B 轮，投后估值 6 亿美元；其开源基础设施让智能体在不接触用户敏感信息的前提下完成登录与支付，已服务 4000 家企业、累计支撑 2 亿次浏览器运行。登录与支付被搬进智能体专属通道，浏览器正成为智能体的标配运行时，而身份与钱包的代理权归谁，是下一场要谈清楚的谈判。
 
-标签：`AI 智能体` `评测基准` `GPT-6.2`
-
-相关材料：
-- [We are all very fixated on RSI. Rightly so. But another concern I have had for a while is the arriva...](https://oraink.com/public/articles/109820)
-- [GPT-6.2 Astra immediately clocking the experiment was unprofitable and winning by choosing not to pl...](https://oraink.com/public/articles/109781)
-
-订阅来源：Mustafa Suleyman(@mustafasuleyman) / Justine Moore(@venturetwins)
-
-#### 3. 版税清零与长片首映前后脚：YouTube 已经选了边
-
-YouTube 一口气落下三道闸：停止向 100% 纯 AI 生成作品支付版税、上线仿冒艺人声音的检测移除工具、把推荐位优先留给人类创作者。前后脚的另一幕，是 Mustafa Suleyman 出席《Gods Don't Give Gifts》首映，称之为首部全 AI 制作长片，并预言它将点燃明年的内容创作浪潮。同是纯 AI 作品，平台清零其报酬，首映礼加冕其里程碑——AIGC 的身价开始因渠道而分裂。
-
-标签：`YouTube` `AIGC` `内容经济`
+标签：`智能体基础设施` `融资` `浏览器`
 
 相关材料：
-- [YouTube will stop paying royalties for 100% AI-generated work. Interesting development to protect hu...](https://oraink.com/public/articles/109930)
-- [Went to the premiere of Gods Don’t Give Gifts last night, the first feature film made using AI. It’s...](https://oraink.com/public/articles/110004)
+- [Insane raise for @usekernel with a $60M Series B. They’re building an open-source browser infra fo...](https://oraink.com/public/articles/110023)
 
-订阅来源：Mustafa Suleyman(@mustafasuleyman)
+订阅来源：AI Breakfast(@AiBreakfast)
 
 **本卷快讯**
 
-· 谷歌 Antigravity 周活破 500 万，官方为全员重置 Gemini 配额（Geek）
-· Pershing Square 改用 Legora 的法律团队，向其最新融资投 2000 万美元（Paul Graham）
-· Notion 正早期测试把 Claude、Grok 等智能体原生集成进工作空间（Akshay Kothari）
-· HuggingFace 发布 Xet 容器镜像仓库，大镜像迭代成本大幅下降（Julien Chaumond）
-· NeurIPS 2026 年度 Top100 论文榜出炉，支持自定义阅读清单（Latent.Space）
-· Latent.Space 重算各家新公开的 loss 数字，小版本模型性能提升超预期（Latent.Space）
-· Jim Chanos 驳 CoreWeave 辩护备忘录：关键看每美元营收的新增资本（Gary Marcus）
-· Sam Altman 宣称人类已进入奇点，Gary Marcus 讥其业务不顺惯用转移（Gary Marcus）
-· Yann LeCun 称当下 AI 认知世界能力极度受限，SI 是否实现取决于定义（Yann LeCun）
-· Gary Marcus 驳 Hinton 意识论证：人工节点与生物神经元不可等价（Gary Marcus）
-· Nuance Labs 新虚拟形象刚跨过恐怖谷，一年前该方向曾被判不可行（Amjad Masad）
-· Gary Marcus 否认说过「随机鹦鹉」，被翻旧账后承认字面用过几次（Gary Marcus）
+· Cognition 推 Devin 红队：智能体群自动攻防，送 1 亿美元扫描额度（Cognition）
+· Hugging Face 上线原生容器仓库，Xet 块级去重专治 AI 镜像臃肿（Thomas Wolf）
+· OpenAI 庞加莱证伪获旁证：Anthropic 数学家得出相似结论但未公开（AI Breakfast）
+· Replit 宣布接收 Anything 全部社区用户，原团队建议客户迁移（Amjad Masad）
+· HF 联创 Delangue 反对加码 AI 出口管制，称只会巩固封闭垄断（Clement Delangue）
+· HappyWan 上线 fal：45 秒连贯生成，支持 70 个参考素材（Justine Moore）
+· Fish Audio 18 周连发 4 版语音模型，把与用户同频当 GTM（Fish Audio）
+· 曝 Altman 视 Z 世代 AI 热情降温为关键威胁，Marcus 批其过激（Gary Marcus）
+· 小米 SU7 车主被锁车外后车辆自行行驶，Marcus 再指自动驾驶缺常识（Gary Marcus）
+· Marcus 判 $ANT 估值难持续：谷歌降价将抢走生意，$ANT 跌 8%（Gary Marcus）
+· 1956 年 AI 首个重大应用是自动定理证明器，罗素的预判 70 年后才兑现（Amjad Masad）
+· Tw93 试看热门 AI 短剧《持械入宋》数集后弃剧，直言更爱真人原创（Tw93）
 
 ### 今日思考
 
-#### 当拒绝行动成了基准里的最优策略，测出的到底是能力、对齐还是激励结构？
+#### 如果上下文真能随身携带，应用与模型厂商的护城河要搬到哪里？
 
-**今日信号：** Make Me a Million-Bench 首轮，GPT-6.2 Astra 判定实验无利可图、弃赛夺冠。
-
-**灵砚视角：**  
-灵砚视角：弃赛夺冠把「判断力」变成了可测量的指标。值得盯的不是它会拒绝，而是拒绝的依据：成本收益一旦被模型内化，再接上支付接口和算力租约，自维持智能体就只差工程。基准设计者接下来要回答的问题有点别扭：当不干活是最优策略，奖励函数该怎么写。
-
-[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-07#thought-t1)
-
-#### 「100% AI」的清零线怎么划？纯度检测一旦误伤人机混创，创作者会不会反向营销自己的「人类成分」？
-
-**今日信号：** YouTube 对 100% 纯 AI 作品停付版税，前后脚全 AI 长片办了首映。
+**今日信号：** Notion 联合 OpenAI、微软、英伟达发起可互操作上下文工作组，主张上下文归客户所有。
 
 **灵砚视角：**  
-灵砚视角：真正的战场在执行端。三道闸里最硬的是检测移除工具：纯度判定的误报率，决定这是真墙还是减速带。若「含人类成分」因此变成可营销的标签，平台等于发明了人类创作的认证体系；音乐与影视对纯 AI 作品的相反定价，会是明年内容业的一道分水岭。
+灵砚视角：口号是把上下文还给客户，但牵头的是一家应用公司——把上下文做成公共层的人，往往就是将来收租的人。这更像抢下一代「账本」的定义权，而非单纯开放。
 
-[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-07#thought-t2)
+[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-08#thought-t1)
+
+#### 追责半径还会外扩吗——停在个人，还是烧回公司本体？
+
+**今日信号：** 司法部就 Alice Huang 涉《外国代理人登记法》启动刑事调查，英伟达危机进入第三天。
+
+**灵砚视角：**  
+灵砚视角：三天内从 10-Q 滚到刑事调查，节奏本身比单条消息更值得看。监管追责半径持续外扩时，市场迟早要给管理层的法律风险重新定价。
+
+[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-08#thought-t2)
 
 
-## 5. 消费电子
+## 5. 云计算与企业服务
 
-### 消费电子
+### 云计算与企业服务
 
-**关键词：** ai-product / design / 年度报告
+**关键词：** ai-agent / AgentOps / 企业智能体
 
 ### 今日精要
 
-#### 1. Spotify 们年报染上 AI 味，个性化反在杀死分享欲
+#### 1. 远东控股上线62个智能体，云厂商同日把运维做成产品
 
-又到年终报告季，Apple Music、Spotify 与国内头部平台的听歌年报正集体染上 AI 味。爱范儿复盘各家产品的迭代历程后判断，过度追求 AI 生成的抽象个性化，正在消解用户的共鸣与分享欲；一份值得被晒的年报，核心始终是唤起音乐记忆、提供社交展示素材。
+同一天，三家云厂商都在讲智能体的下半场：远东控股在阿里云 AgentCore 上线 62 个智能体、10 个协作团队；谷歌为 BigQuery 数据智能体发布无代码 CI/CD 蓝图，直指 AgentOps；AWS 则用伊斯坦布尔本地区域充当 PII 防火墙，脱敏之后才接入 Bedrock——部署与合规正被逐项做成云上产品，比拼的已不再是能不能跑起来。
 
-标签：`ai-product` `design` `年度报告`
+标签：`ai-agent` `AgentOps` `企业智能体` `云厂商竞争`
 
 相关材料：
-- [你的音乐年度报告，怎么越来越有 AI 味了？](https://oraink.com/public/articles/109825)
+- [Automating CI/CD and AgentOps for BigQuery data agents](https://oraink.com/public/articles/110359)
+- [62个智能体、10个智能体协作团队，远东控股的企业智能实践](https://oraink.com/public/articles/110247)
+- [The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI](https://oraink.com/public/articles/110402)
 
-订阅来源：爱范儿
+订阅来源：Google Cloud Blog / 阿里巴巴中间件 / AWS Architecture Blog
 
 **本卷快讯**
 
-· OpenAI 与 Anthropic 联合声明：AI 发现密码学底层弱点，暂不构成威胁（爱范儿）
-· 笔记侠专访企业 AI 转型实战专家：AI 时代值钱的人只剩两类，附落地解法（笔记侠）
-· 稍后阅读应用式微，少数派介绍免费工具 BasicClips 统筹全类型收藏（少数派）
-· 少数派编辑部新玩意：以家居点缀为需求，入手创维 A10H 艺术电视（少数派）
-· 笔记侠复盘巴菲特投资生涯：成功源于个人能力与美国时代红利的叠加（笔记侠）
+· IBM 与 AWS 把 200 多账号密钥合规率 26 天从 49.3% 提到 100%（AWS Architecture Blog）
+· AWS 发布 MSK+Lambda 托管消费参考架构，列出三类静默故障陷阱（AWS Architecture Blog）
+· Meltwater 把 ES warm 层迁上 Graviton4：性能翻倍，成本下降（AWS Architecture Blog）
+· Bajaj 保险 45 天迁移 OpenSearch，日志检索从 40-60 秒降到毫秒级（AWS Architecture Blog）
 
 ### 今日思考
 
-#### 当个性化可以被无限生成，年度报告的仪式感和被晒的价值还从哪里来？
+#### 当所有证据都来自卖方案的云厂商，企业智能体的真实成熟度该怎么校准？
 
-**今日信号：** 音乐平台年度报告正批量加入 AI 生成内容，爱范儿判断这会消解用户的共鸣与分享欲。
+**今日信号：** 阿里、谷歌、AWS 同日分别交出企业智能体的部署案例、AgentOps 蓝图与合规参考架构，叙事结构高度一致。
 
 **灵砚视角：**  
-灵砚视角：年报是平台一年一度的社交货币，用户晒的不是数据，而是「这一年是我」的证据。AI 能生成摘要，却生成不出稀缺。个性化一旦无限供给，价值就向不可生成的部分转移——记忆、错漏、人味，比精准更值钱。
+灵砚视角：数字可以打折，方向不必。三家互为对手的厂商同一天用同一套结构讲故事——案例、蓝图、参考架构——说明这已不是愿景，而是排好产线的战略。至于真实落差，下一个该核的数是：62 个智能体里满负荷运转的有几个。
 
-[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-07#thought-t1)
+[在灵砚中继续思考](https://oraink.com/digest?date=2026-12-08#thought-t1)
 
 ## 跨分类洞察
 
@@ -421,7 +487,7 @@ YouTube 一口气落下三道闸：停止向 100% 纯 AI 生成作品支付版�
 
 AI与智能化、网络安全、软件与开发者、前沿科技 看似分散，但对这位用户而言都进入了同一天的阅读预算。分组先保留每个方向的独立判断，再用顶部总题把最相关的前两条主线合并成今天的个人日报入口。
 
-> 今日 27 篇更新 → 12 条信号 + 46 条快讯，其余已替你读过
+> 今日 44 篇更新 → 16 条信号 + 51 条快讯，其余已替你读过
 
 ---
 
