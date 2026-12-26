@@ -1,3 +1,3 @@
 # 灵砚公开日报与周报
 
-- [从 Agent 商业化到 Debian 后门，AI 落地提速，安全治理同步进场](daily/2026/12/2026-12-26.md)
+- [灵砚周刊·AI与智能化 2026-W52｜Anthropic 研究锁遭反向封杀](weekly/2026/ai-intelligence/2026-W52.md)
